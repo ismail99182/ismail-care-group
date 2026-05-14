@@ -1,0 +1,6 @@
+{
+  "name": "ismail-care-group",
+  "build_command": "pnpm run build",
+  "dev_command": "pnpm run dev",
+  "port": 3000
+}
