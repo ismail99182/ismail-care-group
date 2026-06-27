@@ -85,8 +85,8 @@ export default function About() {
           <h2 className="text-4xl font-bold mb-12 text-center">Our Leadership Team</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
-              { name: 'Mr. Ismail Ahmed', title: 'Founder & CEO', bio: 'Visionary leader with 25+ years in healthcare' },
-              { name: 'Dr. Fatima Khan', title: 'Chief Medical Officer', bio: 'Renowned physician with expertise in multiple specialties' },
+              { name: 'Mr. Ismail qadri', title: 'Founder & CEO', bio: 'Visionary leader with 25+ years in healthcare' },
+              { name: 'Dr. Muhammad khan', title: 'Chief Medical Officer', bio: 'Renowned physician with expertise in multiple specialties' },
               { name: 'Mr. Usman Malik', title: 'Chief Operations Officer', bio: 'Operations expert ensuring excellence in service delivery' },
             ].map((member, idx) => (
               <div key={idx} className="text-center">
